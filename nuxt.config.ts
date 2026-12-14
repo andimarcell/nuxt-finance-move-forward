@@ -38,10 +38,7 @@ export default defineNuxtConfig({
 
   // Preset Nitro dinamis (Vercel untuk Web, Static untuk Mobile)
   nitro: {
-    preset: isMobileBuild ? 'static' : 'vercel',
-    externals: {
-      inline: ['@iconify/utils']
-    }
+    preset: isMobileBuild ? 'static' : 'vercel'
   },
 
   vite: {
