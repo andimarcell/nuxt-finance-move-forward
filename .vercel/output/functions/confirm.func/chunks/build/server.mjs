@@ -1,5 +1,5 @@
 import process from 'node:process';globalThis._importMeta_=globalThis._importMeta_||{url:"file:///_entry.js",env:process.env};import { defineComponent, provide, computed, ref, inject, toRefs, getCurrentInstance, h, toValue, toHandlerKey, camelize, unref, openBlock, createBlock, Teleport, renderSlot, createCommentVNode, withCtx, toRef, hasInjectionContext, isRef, shallowRef, cloneVNode, createElementBlock, mergeProps, createVNode, resolveDynamicComponent, watch, toDisplayString, useModel, createTextVNode, mergeModels, useSlots, watchEffect, markRaw, nextTick, Fragment, resolveComponent, Comment, onServerPrefetch, defineAsyncComponent, reactive, useSSRContext, shallowReactive, Suspense, createApp, renderList, useId, onErrorCaptured, effectScope, useTemplateRef, withModifiers, normalizeProps, guardReactiveProps, normalizeStyle, getCurrentScope, isReadonly, isShallow, isReactive, toRaw } from 'vue';
-import { B as serialize, r as hasProtocol, u as isScriptProtocol, v as joinURL, w as klona, f as defu, t as isEqual, H as withQuery, A as sanitizeStatusCode, y as parseURL, i as encodePath, d as decodePath, g as defuFn, x as parseQuery, k as getContext, I as withTrailingSlash, J as withoutTrailingSlash, $ as $fetch$1, b as baseURL, s as hash, c as createError$1, j as executeAsync, l as getHeader, C as setCookie, D as setHeader } from '../_/nitro.mjs';
+import { C as serialize, s as hasProtocol, v as isScriptProtocol, w as joinURL, x as klona, f as defu, u as isEqual, I as withQuery, B as sanitizeStatusCode, z as parseURL, i as encodePath, d as decodePath, g as defuFn, y as parseQuery, k as getContext, m as getIconCSS, J as withTrailingSlash, K as withoutTrailingSlash, $ as $fetch$1, b as baseURL, t as hash, c as createError$1, j as executeAsync, l as getHeader, D as setCookie, E as setHeader } from '../_/nitro.mjs';
 import { useRoute as useRoute$1, RouterView, createMemoryHistory, createRouter, START_LOCATION } from 'vue-router';
 import { createServerClient, parseCookieHeader } from '@supabase/ssr';
 import { Icon, getIcon, loadIcon as loadIcon$1, _api, addAPIProvider, setCustomIconsLoader } from '@iconify/vue';
@@ -9,13 +9,11 @@ import { ssrRenderComponent, ssrRenderVNode, ssrRenderSlot, ssrRenderClass, ssrI
 import { reactivePick, unrefElement, useMounted, useDebounceFn, reactiveOmit, defaultWindow, onKeyStroke, useVModel, createSharedComposable, useRafFn } from '@vueuse/core';
 import { isClient, useTimeoutFn, useTimeout } from '@vueuse/shared';
 import { createTV } from 'tailwind-variants';
-import { getIconCSS } from '@iconify/utils/lib/css/icon';
 import { u as useHead$1, a as useSeoMeta$1, h as headSymbol } from '../routes/renderer.mjs';
 import 'node:http';
 import 'node:https';
 import 'node:events';
 import 'node:buffer';
-import '@iconify/utils';
 import 'node:crypto';
 import 'consola';
 import 'node:fs';

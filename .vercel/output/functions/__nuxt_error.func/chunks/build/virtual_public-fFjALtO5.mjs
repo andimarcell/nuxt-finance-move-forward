@@ -1,4 +1,4 @@
-import { z as publicAssetsURL } from '../_/nitro.mjs';
+import { A as publicAssetsURL } from '../_/nitro.mjs';
 
 const _imports_0 = publicAssetsURL("/favicon.ico");
 

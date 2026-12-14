@@ -1,9 +1,8 @@
-import process from 'node:process';globalThis._importMeta_={url:import.meta.url,env:process.env};import { x as parseQuery, q as getRouteRulesForPath, H as withQuery, E as toNodeListener, F as useNitroApp } from './chunks/_/nitro.mjs';
+import process from 'node:process';globalThis._importMeta_={url:import.meta.url,env:process.env};import { y as parseQuery, r as getRouteRulesForPath, I as withQuery, F as toNodeListener, G as useNitroApp } from './chunks/_/nitro.mjs';
 import 'node:http';
 import 'node:https';
 import 'node:events';
 import 'node:buffer';
-import '@iconify/utils';
 import 'node:crypto';
 import 'consola';
 import 'node:fs';
