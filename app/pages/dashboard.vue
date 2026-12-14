@@ -14,7 +14,7 @@ import { transactionViewsItems } from "~/utils/constants";
 const config = useRuntimeConfig();
 const isMemberMode = config.public.memberMode;
 
-const selectedView = ref(transactionViewsItems[1]);
+const selectedView = ref("tahunan");
 const referenceDate = ref(new Date());
 const isModalOpen = ref(false);
 const selectedTransaction = ref(null);
